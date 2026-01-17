@@ -1,0 +1,49 @@
+# Environment variables (contains API keys)
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Generated outputs
+predictions/
+
+# Data files (optional - uncomment if you want to exclude them)
+# train/
+# test/
+# train.csv
+# test.csv
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# API service files (if not needed)
+api_service.py
+requirements_api.txt
+API_README.md
