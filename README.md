@@ -153,7 +153,7 @@ project/
 │   ├── *.docx                          # Word documents
 │   └── *.png                           # Image documents
 ├── .env                                # API key configuration
-├── metadata_extraction_fixed.ipynb    # Main notebook
+├── metadata_extraction.ipynb           # Main notebook
 ├── README.md                           # This file
 ├── test.csv                            # Test labels
 └── train.csv                           # Training labels
@@ -163,7 +163,7 @@ project/
 
 ### Option 1: Run All Cells (Recommended)
 
-1. Open `metadata_extraction_fixed.ipynb` in Jupyter Notebook or VS Code
+1. Open `metadata_extraction.ipynb` in Jupyter Notebook or VS Code
 2. Select "Run All" from the menu
 3. The notebook will execute all cells sequentially
 4. Total execution time: 5-15 minutes depending on document count
